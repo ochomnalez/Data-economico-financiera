@@ -1,5 +1,27 @@
 [
  {
+  "id": "ipi_manufacturero",
+  "periodo": "2026-10",
+  "titulo": "Producción industrial de octubre 2026",
+  "texto": "+0,7% mensual (desest.) · −2,7% interanual.",
+  "valor": 0.68,
+  "unidad": "%",
+  "ruta": "#/mas/industria",
+  "fecha": "2026-12-10T01:37:08+00:00",
+  "nuevo_periodo": true
+ },
+ {
+  "id": "ipi_minero",
+  "periodo": "2026-10",
+  "titulo": "Producción minera de octubre 2026",
+  "texto": "+1,4% mensual (desest.) · +8,8% interanual.",
+  "valor": 1.37,
+  "unidad": "%",
+  "ruta": "#/mas/mineria",
+  "fecha": "2026-12-10T01:37:08+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "emae",
   "periodo": "2026-09",
   "titulo": "Actividad económica (EMAE) de septiembre 2026",
