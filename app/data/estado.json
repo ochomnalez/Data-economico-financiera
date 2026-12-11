@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T10:04:08+00:00",
+ "actualizado": "2026-12-11T04:31:16+00:00",
  "periodos": {
   "ipc": "2026-10",
   "canastas": "2026-10",
@@ -15,7 +15,7 @@
   "crianza": "2026-10",
   "comex": "2026-10",
   "poblacion": "2040",
-  "caba_ipc": "2026-10",
+  "caba_ipc": "2026-11",
   "caba_lineas": "2026-10",
   "caba_alquileres": "2026-10"
  },
@@ -150,10 +150,10 @@
   },
   "caba_ipc": {
    "id": "caba_ipc",
-   "periodo": "2026-10",
-   "titulo": "Inflación en la Ciudad (IPCBA) de octubre 2026",
-   "texto": "1,9% mensual · 32,5% interanual en CABA. Es un anticipo: el INDEC publica el IPC nacional unos días después.",
-   "valor": 1.92,
+   "periodo": "2026-11",
+   "titulo": "Inflación en la Ciudad (IPCBA) de noviembre 2026",
+   "texto": "1,6% mensual · 31,5% interanual en CABA. Es un anticipo: el INDEC publica el IPC nacional unos días después.",
+   "valor": 1.62,
    "unidad": "%",
    "ruta": "#/mas/caba"
   },
@@ -280,7 +280,7 @@
    "seccion": "Ciudad de Buenos Aires",
    "frecuencia": "Mensual",
    "endpoint": "IDECBA · banco de datos",
-   "periodo": "2026-10"
+   "periodo": "2026-11"
   },
   "caba_lineas": {
    "nombre": "Líneas de pobreza e indigencia de la Ciudad",

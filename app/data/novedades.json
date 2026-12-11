@@ -1,5 +1,16 @@
 [
  {
+  "id": "caba_ipc",
+  "periodo": "2026-11",
+  "titulo": "Inflación en la Ciudad (IPCBA) de noviembre 2026",
+  "texto": "1,6% mensual · 31,5% interanual en CABA. Es un anticipo: el INDEC publica el IPC nacional unos días después.",
+  "valor": 1.62,
+  "unidad": "%",
+  "ruta": "#/mas/caba",
+  "fecha": "2026-12-11T04:31:16+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "ipi_manufacturero",
   "periodo": "2026-10",
   "titulo": "Producción industrial de octubre 2026",
