@@ -1,5 +1,27 @@
 [
  {
+  "id": "ipc",
+  "periodo": "2026-11",
+  "titulo": "Inflación de noviembre 2026",
+  "texto": "1,5% mensual · 31,9% interanual. Respecto del mes anterior (2,2%) bajó.",
+  "valor": 1.5,
+  "unidad": "%",
+  "ruta": "#/precios",
+  "fecha": "2026-12-16T05:07:14+00:00",
+  "nuevo_periodo": true
+ },
+ {
+  "id": "canastas",
+  "periodo": "2026-11",
+  "titulo": "Canastas básicas de noviembre 2026",
+  "texto": "Una familia tipo necesitó $1.697.128 para no ser pobre (CBT, +0,4% mensual) y $757.647 para no ser indigente (CBA).",
+  "valor": 1697128.0,
+  "unidad": "$",
+  "ruta": "#/precios/canastas",
+  "fecha": "2026-12-16T05:07:14+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "caba_ipc",
   "periodo": "2026-11",
   "titulo": "Inflación en la Ciudad (IPCBA) de noviembre 2026",
