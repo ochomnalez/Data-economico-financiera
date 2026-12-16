@@ -1,5 +1,16 @@
 [
  {
+  "id": "salarios",
+  "periodo": "2026-10",
+  "titulo": "Salarios de octubre 2026",
+  "texto": "Nivel general 1,6% mensual · 33,1% interanual. Salario real registrado: −1,4% interanual (octubre 2026).",
+  "valor": 1.57,
+  "unidad": "%",
+  "ruta": "#/ingresos",
+  "fecha": "2026-12-16T20:23:23+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "ipc",
   "periodo": "2026-11",
   "titulo": "Inflación de noviembre 2026",
