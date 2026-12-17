@@ -1,5 +1,50 @@
 [
  {
+  "id": "mayoristas",
+  "periodo": "2026-11",
+  "titulo": "Precios mayoristas de noviembre 2026",
+  "texto": "IPIM 0,0% mensual · 27,7% interanual.",
+  "valor": 0.0,
+  "unidad": "%",
+  "ruta": "#/mas/mayoristas",
+  "fecha": "2026-12-17T22:50:57+00:00",
+  "nuevo_periodo": true
+ },
+ {
+  "id": "icc",
+  "periodo": "2026-11",
+  "titulo": "Costo de la construcción de noviembre 2026",
+  "texto": "2,1% mensual · 30,9% interanual (GBA).",
+  "valor": 2.1,
+  "unidad": "%",
+  "ruta": "#/mas/construccion",
+  "fecha": "2026-12-17T22:50:57+00:00",
+  "nuevo_periodo": true
+ },
+ {
+  "id": "obra_publica",
+  "periodo": "2026-11",
+  "titulo": "Índices para obra pública de noviembre 2026",
+  "texto": "Se actualizaron los 21 índices del Decreto 1295/2002.",
+  "valor": null,
+  "unidad": "",
+  "ruta": "#/mas/obra-publica",
+  "silencioso": true,
+  "fecha": "2026-12-17T22:50:57+00:00",
+  "nuevo_periodo": true
+ },
+ {
+  "id": "crianza",
+  "periodo": "2026-11",
+  "titulo": "Canasta de crianza de noviembre 2026",
+  "texto": "Criar a un chico de 6 a 12 años costó $765.721 por mes (bienes, servicios y tiempo de cuidado).",
+  "valor": 765721.0,
+  "unidad": "$",
+  "ruta": "#/mas/crianza",
+  "fecha": "2026-12-17T22:50:57+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "salarios",
   "periodo": "2026-10",
   "titulo": "Salarios de octubre 2026",
