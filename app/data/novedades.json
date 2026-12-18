@@ -1,5 +1,16 @@
 [
  {
+  "id": "caba_alquileres",
+  "periodo": "2026-11",
+  "titulo": "Alquileres en la Ciudad — noviembre 2026",
+  "texto": "Un 2 ambientes se publicó en promedio a $833.772 por mes (+26,7% interanual).",
+  "valor": 833772.0,
+  "unidad": "$",
+  "ruta": "#/mas/caba",
+  "fecha": "2026-12-18T22:52:48+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "mayoristas",
   "periodo": "2026-11",
   "titulo": "Precios mayoristas de noviembre 2026",

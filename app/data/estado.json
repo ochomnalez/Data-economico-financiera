@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T16:57:38+00:00",
+ "actualizado": "2026-12-18T22:52:48+00:00",
  "periodos": {
   "ipc": "2026-11",
   "canastas": "2026-11",
@@ -17,7 +17,7 @@
   "poblacion": "2040",
   "caba_ipc": "2026-11",
   "caba_lineas": "2026-10",
-  "caba_alquileres": "2026-10"
+  "caba_alquileres": "2026-11"
  },
  "ultimos": {
   "caba_ipc": {
@@ -40,10 +40,10 @@
   },
   "caba_alquileres": {
    "id": "caba_alquileres",
-   "periodo": "2026-10",
-   "titulo": "Alquileres en la Ciudad — octubre 2026",
-   "texto": "Un 2 ambientes se publicó en promedio a $825.180 por mes (+26,2% interanual).",
-   "valor": 825180.0,
+   "periodo": "2026-11",
+   "titulo": "Alquileres en la Ciudad — noviembre 2026",
+   "texto": "Un 2 ambientes se publicó en promedio a $833.772 por mes (+26,7% interanual).",
+   "valor": 833772.0,
    "unidad": "$",
    "ruta": "#/mas/caba"
   }
@@ -166,7 +166,7 @@
    "seccion": "Ciudad de Buenos Aires",
    "frecuencia": "Mensual",
    "endpoint": "IDECBA · banco de datos",
-   "periodo": "2026-10"
+   "periodo": "2026-11"
   }
  },
  "errores": {
