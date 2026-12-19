@@ -1,5 +1,27 @@
 [
  {
+  "id": "trabajo",
+  "periodo": "2026-T3",
+  "titulo": "Mercado de trabajo — 3.er trimestre 2026",
+  "texto": "Desocupación 8,3% (un año antes: 6,6%). Informalidad 19,7%.",
+  "valor": 8.3,
+  "unidad": "%",
+  "ruta": "#/ingresos/trabajo",
+  "fecha": "2026-12-19T15:59:45+00:00",
+  "nuevo_periodo": true
+ },
+ {
+  "id": "comex",
+  "periodo": "2026-11",
+  "titulo": "Comercio exterior de noviembre 2026",
+  "texto": "Superávit comercial de US$ 3.259 millones. Exportaciones US$ 9.202 M · importaciones US$ 5.943 M.",
+  "valor": 3258.9,
+  "unidad": "US$ M",
+  "ruta": "#/mas/comercio",
+  "fecha": "2026-12-19T15:59:45+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "caba_alquileres",
   "periodo": "2026-11",
   "titulo": "Alquileres en la Ciudad — noviembre 2026",
