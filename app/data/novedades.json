@@ -1,5 +1,16 @@
 [
  {
+  "id": "emae",
+  "periodo": "2026-10",
+  "titulo": "Actividad económica (EMAE) de octubre 2026",
+  "texto": "La economía cayó 0,0% respecto del mes anterior (desestacionalizado) y −1,8% interanual.",
+  "valor": -0.04,
+  "unidad": "%",
+  "ruta": "#/actividad",
+  "fecha": "2026-12-21T20:20:22+00:00",
+  "nuevo_periodo": true
+ },
+ {
   "id": "trabajo",
   "periodo": "2026-T3",
   "titulo": "Mercado de trabajo — 3.er trimestre 2026",
