@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:55:03+00:00",
+ "actualizado": "2027-01-01T00:29:10+00:00",
  "periodos": {
   "ipc": "2026-11",
   "canastas": "2026-11",
@@ -142,8 +142,8 @@
    "id": "poblacion",
    "periodo": "2040",
    "titulo": "Proyecciones de población",
-   "texto": "Argentina tiene 46,5 millones de habitantes en 2026.",
-   "valor": 46466688,
+   "texto": "Argentina tiene 46,5 millones de habitantes en 2027.",
+   "valor": 46540071,
    "unidad": "hab.",
    "ruta": "#/mas/poblacion",
    "silencioso": true
